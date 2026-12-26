@@ -22,7 +22,7 @@ Site: <https://botdevendas.duckdns.org>
 
 [![Prévia do vídeo: uma compra no Discord, do clique em Comprar até a avaliação](imagens/video.gif)](https://behamdunirodrigo1-collab.github.io/bot-vendas-discord/video/)
 
-**[Assistir ao vídeo completo, com som (57 segundos)](https://behamdunirodrigo1-collab.github.io/bot-vendas-discord/video/)**
+**[Assistir ao vídeo completo (57 segundos, sem som)](https://behamdunirodrigo1-collab.github.io/bot-vendas-discord/video/)**
 
 As telas do Discord e do painel são reais, capturadas em uma loja de demonstração. Duas partes são exemplo: o Pix, porque essa loja não tem conta de pagamento conectada e a compra foi aprovada pela equipe, e a cena do Minecraft, que foi desenhada.
 

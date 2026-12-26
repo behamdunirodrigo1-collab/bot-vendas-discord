@@ -1,4 +1,4 @@
-<p align="center"><img src="imagens/icone.png" width="150" alt="Ícone do bot: uma barraca de loja com olhos e ponta de balão de conversa"></p>
+<p align="center"><img src="imagens/icone.png" width="150" alt="Ícone do bot: um gato piscando, com as listras de um toldo de loja na testa"></p>
 
 # Bot de Vendas KTY
 
@@ -21,7 +21,7 @@ Site: <https://botdevendas.duckdns.org>
 
 **[Assistir ao vídeo completo, com som (57 segundos)](https://behamdunirodrigo1-collab.github.io/bot-vendas-discord/video/)**
 
-O vídeo é uma demonstração com dados de exemplo. As telas do painel são do próprio bot, e as mensagens foram geradas pelo código dele em uma loja de teste. A janela do Discord foi desenhada para o vídeo, e o pagamento é simulado.
+As telas do Discord e do painel são reais, capturadas em uma loja de demonstração. Duas partes são exemplo: o Pix, porque essa loja não tem conta de pagamento conectada e a compra foi aprovada pela equipe, e a cena do Minecraft, que foi desenhada.
 
 ## O que o comprador recebe
 
@@ -61,7 +61,7 @@ O aviso do Mercado Pago não libera a entrega sozinho. O bot pergunta de volta a
 
 | 1. O cliente vê o anúncio e clica em Comprar | 2. O bot abre um carrinho privado, e o cupom entra na hora |
 |---|---|
-| ![Anúncio de um Cargo VIP por R$ 39,90, com o botão Comprar](imagens/compra-1-anuncio.jpg) | ![Carrinho com o cupom NATAL e o total de R$ 35,91](imagens/compra-2-carrinho.jpg) |
+| ![Canal do Discord com o anúncio de um Cargo VIP por R$ 19,90 e o botão Comprar](imagens/compra-1-anuncio.jpg) | ![Carrinho com o cupom MIAU10 e o total de R$ 17,91](imagens/compra-2-carrinho.jpg) |
 
 | 3. O cliente paga pelo QR Code | 4. O pagamento é confirmado e o produto é entregue |
 |---|---|
@@ -69,9 +69,9 @@ O aviso do Mercado Pago não libera a entrega sozinho. O bot pergunta de volta a
 
 | 5. Depois, o bot pede uma nota no privado | 6. A avaliação aparece em um canal da loja |
 |---|---|
-| ![Pergunta sobre a compra com cinco estrelas para clicar](imagens/compra-5-nota.jpg) | ![Avaliação publicada com cinco estrelas e o comentário](imagens/compra-6-avaliacao.jpg) |
+| ![Pergunta sobre a compra com as cinco estrelas acesas](imagens/compra-5-nota.jpg) | ![Avaliação publicada com cinco estrelas e o comentário](imagens/compra-6-avaliacao.jpg) |
 
-*O QR Code da imagem é só um exemplo e não cobra nada.*
+*Imagens de uma loja de demonstração no Discord. A de número 3 é um exemplo: o QR Code não cobra nada. Mensagens antigas da conversa foram cobertas na imagem 5.*
 
 ## O que dá para vender
 
@@ -83,7 +83,7 @@ O aviso do Mercado Pago não libera a entrega sozinho. O bot pergunta de volta a
 
 O painel também tem estoque, cupons, afiliados, avaliações, suporte ligado ao pedido, convites e backup diário.
 
-![Painel da loja com dados de exemplo](imagens/painel.png)
+![Início do painel com a venda da loja de demonstração](imagens/painel.png)
 
 ### O painel por dentro
 
@@ -97,7 +97,7 @@ O painel também tem estoque, cupons, afiliados, avaliações, suporte ligado ao
 
 **Vender no Minecraft.** O jogador compra pelo comando `/loja` e recebe dentro do jogo.
 
-![Tela do Minecraft com os servidores ligados e a loja dentro do jogo](imagens/painel-minecraft.jpg)
+![Tela do Minecraft com o botão para adicionar um servidor e o nome do plugin](imagens/painel-minecraft.jpg)
 
 <details>
 <summary>Mais telas: avaliações e aparência</summary>
@@ -108,7 +108,7 @@ O painel também tem estoque, cupons, afiliados, avaliações, suporte ligado ao
 
 </details>
 
-*As imagens usam nomes, valores e vendas inventados.*
+*Os produtos são inventados, e o nome da conta do cliente foi trocado por "cliente".*
 
 ## Para o suporte
 

@@ -1,12 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Barraca de loja com rosto de robô e ponta de balão de conversa">
-  <rect width="512" height="512" fill="#1B2833"/>
-  <g transform="translate(256 262) scale(1.12) translate(-256 -270)">
-    <path d="M121 214 125 351q1 27 28 27l19 1q1 29-23 50 47-9 74-50l141-3q28-1 28-28l3-134z" fill="#EDF1F2"/>
-    <path d="M137 109q-9 1-13 11L86 216c-3 57 66 62 70 6l27-114z" fill="#7FD1B9"/>
-    <path d="M182 108 155 220c-1 54 68 56 69 3l6-116z" fill="#3B8E7B"/>
-    <path d="M229 107 223 222c0 55 70 54 69 0l-10-115z" fill="#7FD1B9"/>
-    <path d="M281 107 291 221c2 53 71 53 69-2l-32-111z" fill="#3B8E7B"/>
-    <path d="M327 108 359 220c6 55 74 47 68-7l-40-94q-5-10-15-10z" fill="#7FD1B9"/>
-    <path d="M213 297 214 334M302 293 302 329" fill="none" stroke="#1B2833" stroke-width="27" stroke-linecap="round"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Gato vendedor com listras de toldo na testa e ponta de balão de conversa"><rect width="512" height="512" rx="0" fill="#1B2833"/><defs><clipPath id="c"><path d="M93 184 C91 134 98 88 114 62 Q121 51 133 60 L203 116 Q258 104 312 115 L377 57 Q390 47 398 60 C413 90 421 134 420 178 C438 226 441 280 428 322 C411 384 340 413 262 413 L214 411 Q196 446 151 461 Q170 431 166 401 C120 386 92 356 84 318 C74 274 78 224 93 184 Z"/></clipPath></defs>
+    <g transform="translate(0 -2)"><path d="M118 322 L56 309 M121 350 L64 361 M396 319 L457 304 M394 347 L452 357" stroke="#EDF1F2" stroke-width="11" stroke-linecap="round" fill="none"/><path d="M93 184 C91 134 98 88 114 62 Q121 51 133 60 L203 116 Q258 104 312 115 L377 57 Q390 47 398 60 C413 90 421 134 420 178 C438 226 441 280 428 322 C411 384 340 413 262 413 L214 411 Q196 446 151 461 Q170 431 166 401 C120 386 92 356 84 318 C74 274 78 224 93 184 Z" fill="#EDF1F2"/><g clip-path="url(#c)"><path d="M0 20 L0 196 L72 196 C72 248 146 248 146 196 L188 20 Z" fill="#7FD1B9"/><path d="M188 20 L146 196 C146 248 220 248 220 196 L234 20 Z" fill="#3B8E7B"/><path d="M234 20 L220 196 C220 248 294 248 294 196 L280 20 Z" fill="#7FD1B9"/><path d="M280 20 L294 196 C294 248 368 248 368 196 L325 20 Z" fill="#3B8E7B"/><path d="M325 20 L368 196 C368 248 444 248 444 196 L512 196 L512 20 Z" fill="#7FD1B9"/></g><path d="M178 281 q2 -31 21 -31 q20 1 19 33 q-2 30 -20 30 q-21 -1 -20 -32Z" fill="#1B2833"/><path d="M292 287 q24 -27 50 -3" fill="none" stroke="#1B2833" stroke-width="17" stroke-linecap="round"/><path d="M241 323 q17 -8 34 0 q-3 17 -17 20 q-14 -3 -17 -20Z" fill="#F2A48D"/><path d="M258 343 q-3 24 -25 24 q-13 0 -18 -10 M258 343 q4 24 26 23 q12 0 17 -11" fill="none" stroke="#1B2833" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

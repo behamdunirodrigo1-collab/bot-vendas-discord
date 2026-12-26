@@ -33,7 +33,7 @@ Este texto foi escrito por quem vende o bot, então não é uma avaliação inde
 - Tentativas repetidas de adivinhar keys são bloqueadas por um tempo.
 - O plugin de Minecraft recusa comandos perigosos conhecidos, como `op`, `stop` e `whitelist`.
 
-![Tela de pagamentos: a chave não aparece depois de salva](../imagens/pagamentos.png)
+![Tela de pagamentos, com o campo da chave e o aviso de que ela fica criptografada](../imagens/pagamentos.png)
 
 ## Limites que você precisa conhecer
 

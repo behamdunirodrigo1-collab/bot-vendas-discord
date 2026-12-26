@@ -47,17 +47,3 @@ Este texto foi escrito por quem vende o bot, então não é uma avaliação inde
 - **O bot não garante as lojas.** Cada lojista responde pelo que vende.
 
 Nenhum sistema é totalmente à prova de invasão. Se você achar uma falha, avise o vendedor em particular pelo chat da GGMAX, sem publicar os detalhes.
-
-## O que já foi testado
-
-Situação em 26/12/2026:
-
-| Parte | Situação |
-|---|---|
-| Testes automáticos | 114, todos passando |
-| Pix pelo Mercado Pago | Compras reais de valor baixo, no Discord e dentro do Minecraft |
-| Plugin de Minecraft | Testado em servidores Paper 1.8.8, 1.16.5, 1.21.11 e 26.4.1 |
-| Pix pelo PagBank | Só em simulação. Falta uma compra real |
-| PayPal | Só em simulação. Falta uma compra real |
-
-Na compra real mais recente, o pedido foi confirmado no mesmo segundo em que o aviso do Mercado Pago chegou, e o item foi entregue no jogo 5 segundos depois.

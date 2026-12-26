@@ -17,9 +17,9 @@ Site: <https://botdevendas.duckdns.org>
 
 ## Veja funcionando
 
-[![Prévia do vídeo: uma compra no Discord, do clique em Comprar até a avaliação](imagens/video.gif)](video/como-funciona.mp4)
+[![Prévia do vídeo: uma compra no Discord, do clique em Comprar até a avaliação](imagens/video.gif)](https://behamdunirodrigo1-collab.github.io/bot-vendas-discord/video/)
 
-**[Assistir ao vídeo completo, com som (57 segundos)](video/como-funciona.mp4)**
+**[Assistir ao vídeo completo, com som (57 segundos)](https://behamdunirodrigo1-collab.github.io/bot-vendas-discord/video/)**
 
 O vídeo é uma demonstração com dados de exemplo. As telas do painel são do próprio bot, e as mensagens foram geradas pelo código dele em uma loja de teste. A janela do Discord foi desenhada para o vídeo, e o pagamento é simulado.
 

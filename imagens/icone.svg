@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Barraca de loja com rosto de robô e ponta de balão de conversa">
+  <rect width="512" height="512" fill="#1B2833"/>
+  <g transform="translate(256 262) scale(1.12) translate(-256 -270)">
+    <path d="M121 214 125 351q1 27 28 27l19 1q1 29-23 50 47-9 74-50l141-3q28-1 28-28l3-134z" fill="#EDF1F2"/>
+    <path d="M137 109q-9 1-13 11L86 216c-3 57 66 62 70 6l27-114z" fill="#7FD1B9"/>
+    <path d="M182 108 155 220c-1 54 68 56 69 3l6-116z" fill="#3B8E7B"/>
+    <path d="M229 107 223 222c0 55 70 54 69 0l-10-115z" fill="#7FD1B9"/>
+    <path d="M281 107 291 221c2 53 71 53 69-2l-32-111z" fill="#3B8E7B"/>
+    <path d="M327 108 359 220c6 55 74 47 68-7l-40-94q-5-10-15-10z" fill="#7FD1B9"/>
+    <path d="M213 297 214 334M302 293 302 329" fill="none" stroke="#1B2833" stroke-width="27" stroke-linecap="round"/>
+  </g>
+</svg>

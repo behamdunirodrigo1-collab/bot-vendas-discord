@@ -9,6 +9,7 @@ Esta página foi escrita pelo vendedor para o suporte da GGMAX e para quem está
 | Quer saber | Leia |
 |---|---|
 | Como é uma compra, do clique à entrega | [Vídeo](#veja-funcionando) e [passo a passo com imagens](#a-compra-passo-a-passo) |
+| O que o lojista pode personalizar | [docs/personalizacao.md](docs/personalizacao.md) |
 | Quais dados o bot pega e com quem divide | [docs/dados.md](docs/dados.md) |
 | Se dá para confiar, e quais são os limites | [docs/seguranca.md](docs/seguranca.md) |
 | Como o código trata pagamento, chaves e permissões | [docs/codigo.md](docs/codigo.md) |
@@ -110,6 +111,20 @@ O painel também tem estoque, cupons, afiliados, avaliações, suporte ligado ao
 </details>
 
 *Os produtos são inventados, e o nome da conta do cliente foi trocado por "cliente".*
+
+## Personalização
+
+Cada anúncio pode ter o próprio estilo, com cor, imagem, textos e botão diferentes. Estes três estão no mesmo canal:
+
+| Cartão com capa | Capa e campos extras | Embed clássico |
+|---|---|---|
+| ![Anúncio de cargo VIP com banner verde](imagens/estilo-vip.jpg) | ![Anúncio de key com banner roxo](imagens/estilo-key.jpg) | ![Anúncio de kit em embed clássico](imagens/estilo-kit.jpg) |
+
+O lojista também muda as mensagens da compra, o nome, a foto, o banner e a bio do bot no servidor dele, e as cores do painel:
+
+![O mesmo painel em quatro combinações de cores](imagens/cores-painel.jpg)
+
+**[Ver tudo o que dá para personalizar](docs/personalizacao.md)**
 
 ## Para o suporte
 

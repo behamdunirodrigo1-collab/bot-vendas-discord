@@ -10,6 +10,7 @@ Esta página foi escrita pelo vendedor para o suporte da GGMAX e para quem está
 |---|---|
 | Como é uma compra, do clique à entrega | [Vídeo](#veja-funcionando) e [passo a passo com imagens](#a-compra-passo-a-passo) |
 | O que o lojista pode personalizar | [docs/personalizacao.md](docs/personalizacao.md) |
+| Como funciona o programa de afiliados | [docs/afiliados.md](docs/afiliados.md) |
 | Quais dados o bot pega e com quem divide | [docs/dados.md](docs/dados.md) |
 | Se dá para confiar, e quais são os limites | [docs/seguranca.md](docs/seguranca.md) |
 | Como o código trata pagamento, chaves e permissões | [docs/codigo.md](docs/codigo.md) |
@@ -125,6 +126,16 @@ O lojista também muda as mensagens da compra, o nome, a foto, o banner e a bio 
 ![O mesmo painel em quatro combinações de cores](imagens/cores-painel.jpg)
 
 **[Ver tudo o que dá para personalizar](docs/personalizacao.md)**
+
+## Programa de afiliados
+
+O lojista dá um cupom para cada pessoa que divulga a loja. Quem compra ganha desconto, e o afiliado ganha a comissão que o lojista definiu. Ele acompanha os ganhos e pede o saque por Pix em uma página só dele:
+
+![Página do afiliado com o saldo para sacar, o cupom e as vendas](imagens/afiliado-area.jpg)
+
+Quem paga o afiliado é o lojista. O bot faz a conta e mostra o QR Code, mas não transfere dinheiro. *Os dados da imagem são inventados.*
+
+**[Ver como funciona o programa de afiliados](docs/afiliados.md)**
 
 ## Para o suporte
 

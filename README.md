@@ -1,4 +1,4 @@
-<p align="center"><img src="imagens/icone.png" width="150" alt="Ícone do bot: um gato piscando, com as listras de um toldo de loja na testa"></p>
+<p align="center"><img src="imagens/icone.png" width="150" alt="Ícone do bot: um gato preto de olhos vermelhos mordendo uma moeda"></p>
 
 # Bot de Vendas KTY
 

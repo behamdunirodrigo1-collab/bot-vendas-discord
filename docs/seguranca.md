@@ -39,7 +39,7 @@ Este texto foi escrito por quem vende o bot, então não é uma avaliação inde
 
 - **Nós administramos o servidor.** As chaves ficam criptografadas, mas a máquina que as usa é nossa. Na prática, quem administra o servidor tem como acessar os dados das lojas. É preciso confiar no vendedor, como em qualquer serviço hospedado.
 - **A chave do Mercado Pago é poderosa.** Ela dá acesso amplo à conta. O bot usa para ver o nome da conta e para criar, consultar e cancelar cobranças. Crie uma aplicação só para o bot, assim dá para cancelar sem afetar o resto.
-- **O código é fechado.** Nenhuma empresa independente revisou o bot.
+- **O código completo é fechado.** Publicamos só [alguns trechos](codigo.md), e nenhuma empresa independente revisou o bot.
 - **Um bot atende todas as lojas.** Se ele ou o servidor cair, todas param até voltar. Não há garantia de tempo no ar.
 - **Os backups ficam no mesmo servidor.** O lojista pode baixar uma cópia pelo painel, e deveria fazer isso de vez em quando.
 - **O plugin executa comandos no console.** Quem controla a conta do lojista escolhe esses comandos. A lista de bloqueio ajuda, mas não cobre tudo. Use verificação em duas etapas no Discord.

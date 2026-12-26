@@ -11,6 +11,7 @@ Esta página foi escrita pelo vendedor para o suporte da GGMAX e para quem está
 | Como é uma compra, do clique à entrega | [Vídeo](#veja-funcionando) e [passo a passo com imagens](#a-compra-passo-a-passo) |
 | Quais dados o bot pega e com quem divide | [docs/dados.md](docs/dados.md) |
 | Se dá para confiar, e quais são os limites | [docs/seguranca.md](docs/seguranca.md) |
+| Como o código trata pagamento, chaves e permissões | [docs/codigo.md](docs/codigo.md) |
 | Como conferir uma reclamação | [Para o suporte](#para-o-suporte) |
 
 Site: <https://botdevendas.duckdns.org>
@@ -129,7 +130,7 @@ A key funciona uma vez só. Depois de ativada, fica presa à conta que a usou. O
 
 ## O que não está incluído
 
-- O código-fonte do bot não vai junto e não está neste repositório.
+- O código-fonte completo não vai junto. Aqui ficam só [alguns trechos](docs/codigo.md) para consulta.
 - A assinatura "Feito por KTY" é fixa.
 - Afiliados são pagos pelo lojista. O bot faz a conta e mostra o QR Code, mas não transfere dinheiro.
 - O bot não faz reembolso. O lojista devolve pela conta dele.
